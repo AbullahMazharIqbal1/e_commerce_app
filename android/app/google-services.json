@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570187442739",
+    "project_id": "e-commerce-acada",
+    "storage_bucket": "e-commerce-acada.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570187442739:android:7175f2416e4ff267625146",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDytEX92TgPHlT7xq6s39zVkRnQThZDcCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
